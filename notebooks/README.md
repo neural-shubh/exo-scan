@@ -1,1 +1,0 @@
-# Notebooks\n\nUse notebooks for exploration and figures. Move reusable logic into src modules.\n
