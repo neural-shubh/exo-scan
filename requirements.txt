@@ -1,1 +1,7 @@
-numpy\npandas\nscipy\nscikit-learn\ntorch\nastropy\nlightkurve\ngymnasium\nstable-baselines3\nmatplotlib\nseaborn\npytest\npyyaml\ntqdm\n
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+torch>=2.1
+requests>=2.31
+pytest>=7.4
