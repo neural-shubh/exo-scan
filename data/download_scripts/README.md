@@ -1,0 +1,1 @@
+# Download scripts\n\nPlace reproducible download utilities here. Support retries/resuming where practical, log provenance, and never embed credentials.\n

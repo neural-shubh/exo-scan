@@ -1,0 +1,1 @@
+# Data\n\nRaw and derived astronomical data are not committed. Document data source/version, access date, selection criteria, exclusions, terms, preprocessing, cache conventions, and expected formats.\n
