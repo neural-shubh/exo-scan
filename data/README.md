@@ -1,0 +1,1 @@
+Raw data should remain immutable; processed arrays belong in `processed/`. Document source, retrieval date, label definitions, filtering and split policy. Catalog data are not automatically labeled TCEs. Avoid committing large data files.
