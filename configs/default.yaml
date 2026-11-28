@@ -1,0 +1,1 @@
+seed: 42\ndataset:\n  name: kepler\n  version: document_exact_catalogue_version\npreprocessing:\n  global_view_bins: 2001\n  local_view_bins: 201\nmodel:\n  architecture: two_branch_1d_cnn\nevaluation:\n  split_strategy: grouped_by_target_star\n  test_fraction: 0.2\n
