@@ -1,0 +1,1 @@
+# Detection\n\nClassifier architecture, training, inference, and model metadata.\n
