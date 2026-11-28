@@ -1,1 +1,0 @@
-"""Reward definitions. TODO: define and document rewards using controlled experiment truth."""\n
