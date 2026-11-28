@@ -1,1 +1,0 @@
-# Baselines\n\nCompare random, probability-ranking, uncertainty-aware, greedy, and rule-based policies where relevant. Use matched scenarios and budgets.\n
