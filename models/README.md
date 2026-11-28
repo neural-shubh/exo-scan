@@ -1,0 +1,1 @@
+# Model artifacts\n\nWeights are not tracked by default. Publish artifacts separately with architecture, version, training config, split protocol, and checksum.\n
