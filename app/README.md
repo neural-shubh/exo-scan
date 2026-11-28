@@ -1,0 +1,1 @@
+# Optional app/demo\n\nThe UI is supplementary. Research claims must be supported by documented protocols and reproducible scripts, not the app.\n
