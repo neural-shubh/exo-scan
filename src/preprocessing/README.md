@@ -1,1 +1,0 @@
-# Preprocessing\n\nLight-curve retrieval, quality filtering, detrending, folding, and view construction.\n

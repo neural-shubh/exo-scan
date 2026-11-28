@@ -1,1 +1,0 @@
-# Source modules\n\nMove reusable validated code here. Keep experiment entry points separate from reusable functions; avoid notebook-only imports.\n
