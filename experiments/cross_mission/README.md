@@ -1,0 +1,1 @@
+# Cross-mission\n\nDocument Kepler-to-TESS protocol, preprocessing differences, evaluation set, and domain-shift caveats.\n

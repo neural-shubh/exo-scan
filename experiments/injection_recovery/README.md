@@ -1,0 +1,1 @@
+# Injection-recovery\n\nSpecify injection distributions, signal truth, recovery criteria, splits, and seeds. Prevent injected truth from leaking into agent observations.\n

@@ -1,0 +1,1 @@
+# Results\n\nStore lightweight summaries, plots, and metadata. Each result identifies config, seed, split, code revision, and metrics. Avoid raw data and large checkpoints.\n
