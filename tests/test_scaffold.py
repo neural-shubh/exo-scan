@@ -1,1 +1,0 @@
-def test_scaffold_placeholder():\n    assert True\n
