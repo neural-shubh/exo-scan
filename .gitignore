@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n.venv/\nvenv/\n.env\ndata/raw/\ndata/processed/\ndata/cache/\ncache/\ncache2/\n*.npz\n*.npy\n*.parquet\nmodels/*\n!models/README.md\ncheckpoints/\nruns/\nlogs/\n.ipynb_checkpoints/\n.DS_Store\nThumbs.db\n.vscode/\n.idea/\n.streamlit/secrets.toml\n

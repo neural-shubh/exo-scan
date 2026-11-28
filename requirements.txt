@@ -1,0 +1,1 @@
+numpy\npandas\nscipy\nscikit-learn\ntorch\nastropy\nlightkurve\ngymnasium\nstable-baselines3\nmatplotlib\nseaborn\npytest\npyyaml\ntqdm\n
