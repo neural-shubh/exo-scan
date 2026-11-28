@@ -1,0 +1,1 @@
+"""Follow-up prioritization environment.\n\nTODO: migrate and validate the environment using real observation coverage and controlled injections. Preliminary Gaussian re-observation results are not research evidence.\n"""\n
