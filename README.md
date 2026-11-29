@@ -14,6 +14,17 @@ EXO-SCAN is designed as an experimental research pipeline—not simply a classif
 
 ---
 
+## Research Paper
+
+**Title:** EXO-SCAN: Multi-View Exoplanet Candidate Classification and Budget-Constrained Follow-up Prioritization
+
+**Research Preprint:** [Read the paper](https://doi.org/10.5281/zenodo.24630381)
+
+**DOI:** [10.5281/zenodo.24630381](https://doi.org/10.5281/zenodo.24630381)
+
+This manuscript presents the research framework, methodology, and investigation behind EXO-SCAN, exploring multi-view exoplanet candidate classification, uncertainty-aware predictions, and budget-constrained follow-up observation prioritization.
+
+
 ## 1. Motivation
 
 The detection of exoplanets often involves analyzing changes in the brightness of stars over time. When a planet passes in front of its host star, it may produce a small periodic decrease in observed brightness known as a transit.
